@@ -1,0 +1,530 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>210226 💕</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:Arial;
+background:linear-gradient(to bottom,#120018,#000);
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background:url('https://i.imgur.com/YKY28eT.png');
+animation:moveStars 100s linear infinite;
+opacity:0.4;
+z-index:-1;
+}
+
+@keyframes moveStars{
+from{background-position:0 0;}
+to{background-position:10000px 5000px;}
+}
+
+.container{
+padding:30px;
+}
+
+.title{
+font-size:42px;
+margin-top:50px;
+}
+
+.subtitle{
+color:#ffcce6;
+margin-bottom:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:25px;
+max-width:500px;
+margin:auto;
+backdrop-filter:blur(10px);
+}
+
+input{
+padding:15px;
+width:80%;
+border:none;
+border-radius:15px;
+margin-top:15px;
+font-size:16px;
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:15px;
+margin-top:15px;
+background:pink;
+font-size:16px;
+cursor:pointer;
+}
+
+.music{
+margin-top:30px;
+border-radius:20px;
+width:100%;
+max-width:350px;
+height:152px;
+border:none;
+}
+
+.hidden{
+display:none;
+}
+
+.envelope{
+margin-top:40px;
+font-size:28px;
+cursor:pointer;
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+
+.letter{
+background:rgba(255,255,255,0.08);
+padding:30px;
+border-radius:25px;
+max-width:600px;
+margin:30px auto;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:scale(0.9);}
+to{opacity:1;transform:scale(1);}
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:10px;
+margin-top:30px;
+}
+
+.gallery img{
+width:160px;
+height:220px;
+object-fit:cover;
+border-radius:20px;
+border:3px solid white;
+box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+.qr{
+margin-top:50px;
+}
+
+.footer{
+margin-top:60px;
+padding-bottom:30px;
+color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+<div id="login" class="card">
+<h1>🔒 acesso secreto</h1>
+<p>digite nossa senha especial</p>
+
+<input type="password" id="senha" placeholder="senha...">
+<br>
+<button onclick="entrar()">entrar 💕</button>
+</div>
+
+<div id="site" class="hidden">
+
+<h1 class="title">Para o amor da minha vida 💕</h1>
+<p class="subtitle">210226 para sempre ✨</p>
+
+<iframe class="music"
+src="https://open.spotify.com/embed/track/4u7EnebtmKWzUH433cf5Qv"
+allow="autoplay; clipboard-write; encrypted-media">
+</iframe>
+
+<div class="envelope" onclick="abrirCarta()">
+💌 clique para abrir sua carta
+</div>
+
+<div id="carta" class="letter hidden">
+<h2>feliz dia dos namorados 💗</h2>
+
+<p>
+Desde que você apareceu na minha vida,
+meus dias ficaram mais leves,
+mais bonitos e cheios de amor.
+<br><br>
+Você se tornou meu lugar favorito no mundo.
+<br><br>
+Obrigada por existir,
+por cuidar de mim,
+por ser exatamente quem você é.
+<br><br>
+Espero continuar criando milhares de memórias ao seu lado 🌌
+<br><br>
+Eu amo você infinitamente.
+</p>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1200&auto=format&fit=crop">
+</div>
+
+<div class="qr">
+<p>nosso cantinho 💕</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=210226">
+</div>
+
+<div class="footer">
+feito com amor 🦜💕🐦‍⬛
+</div>
+
+</div>
+
+</div>
+
+<script>
+function entrar(){
+const senha=document.getElementById('senha').value;
+
+if(senha==='210226'){
+document.getElementById('login').style.display='none';
+document.getElementById('site').classList.remove('hidden');
+}else{
+alert('senha incorreta 💔');
+}
+}
+
+function abrirCarta(){
+document.getElementById('carta').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
+```
+
+---
+
+# 🚀 COMO PUBLICAR (2 MINUTOS)
+
+1. crie o arquivo `index.html`
+2. cole tudo
+3. salve
+4. abra:
+https://app.netlify.com/drop
+5. arraste o arquivo
+
+✨ pronto
+
+Seu site vai funcionar imediatamente.
+
+---
+
+# 📱 COMO VIRAR APP
+
+No Android:
+
+1. abra o link
+2. clique nos 3 pontinhos
+3. “Adicionar à tela inicial”
+
+Pronto 💕
+# 💕 VERSÃO ULTRA SIMPLES (SEM ERROS)
+
+Essa versão é MUITO mais fácil 💕
+Você só vai:
+
+1. criar UM arquivo
+2. colar o código
+3. publicar
+
+Sem React.
+Sem Vite.
+Sem terminal.
+Sem instalar nada.
+
+---
+
+# 🌐 COMO PUBLICAR
+
+Use:
+https://app.netlify.com/drop
+
+Você só vai arrastar o arquivo HTML lá.
+
+E pronto ✨
+
+---
+
+# 📄 CRIE UM ARQUIVO CHAMADO:
+
+```txt
+index.html
+```
+
+---
+
+# 💌 COLE TUDO ISSO DENTRO DO ARQUIVO:
+
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>210226 💕</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:Arial;
+background:linear-gradient(to bottom,#120018,#000);
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background:url('https://i.imgur.com/YKY28eT.png');
+animation:moveStars 100s linear infinite;
+opacity:0.4;
+z-index:-1;
+}
+
+@keyframes moveStars{
+from{background-position:0 0;}
+to{background-position:10000px 5000px;}
+}
+
+.container{
+padding:30px;
+}
+
+.title{
+font-size:42px;
+margin-top:50px;
+}
+
+.subtitle{
+color:#ffcce6;
+margin-bottom:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:25px;
+max-width:500px;
+margin:auto;
+backdrop-filter:blur(10px);
+}
+
+input{
+padding:15px;
+width:80%;
+border:none;
+border-radius:15px;
+margin-top:15px;
+font-size:16px;
+}
+
+button{
+padding:15px 30px;
+border:none;
+border-radius:15px;
+margin-top:15px;
+background:pink;
+font-size:16px;
+cursor:pointer;
+}
+
+.music{
+margin-top:30px;
+border-radius:20px;
+width:100%;
+max-width:350px;
+height:152px;
+border:none;
+}
+
+.hidden{
+display:none;
+}
+
+.envelope{
+margin-top:40px;
+font-size:28px;
+cursor:pointer;
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+
+.letter{
+background:rgba(255,255,255,0.08);
+padding:30px;
+border-radius:25px;
+max-width:600px;
+margin:30px auto;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:scale(0.9);}
+to{opacity:1;transform:scale(1);}
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:10px;
+margin-top:30px;
+}
+
+.gallery img{
+width:160px;
+height:220px;
+object-fit:cover;
+border-radius:20px;
+border:3px solid white;
+box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+.qr{
+margin-top:50px;
+}
+
+.footer{
+margin-top:60px;
+padding-bottom:30px;
+color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+<div id="login" class="card">
+<h1>🔒 acesso secreto</h1>
+<p>digite nossa senha especial</p>
+
+<input type="password" id="senha" placeholder="senha...">
+<br>
+<button onclick="entrar()">entrar 💕</button>
+</div>
+
+<div id="site" class="hidden">
+
+<h1 class="title">Para o amor da minha vida 💕</h1>
+<p class="subtitle">210226 para sempre ✨</p>
+
+<iframe class="music"
+src="https://open.spotify.com/embed/track/4u7EnebtmKWzUH433cf5Qv"
+allow="autoplay; clipboard-write; encrypted-media">
+</iframe>
+
+<div class="envelope" onclick="abrirCarta()">
+💌 clique para abrir sua carta
+</div>
+
+<div id="carta" class="letter hidden">
+<h2>feliz dia dos namorados 💗</h2>
+
+<p>
+Desde que você apareceu na minha vida,
+meus dias ficaram mais leves,
+mais bonitos e cheios de amor.
+<br><br>
+Você se tornou meu lugar favorito no mundo.
+<br><br>
+Obrigada por existir,
+por cuidar de mim,
+por ser exatamente quem você é.
+<br><br>
+Espero continuar criando milhares de memórias ao seu lado 🌌
+<br><br>
+Eu amo você infinitamente.
+</p>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1200&auto=format&fit=crop">
+</div>
+
+<div class="qr">
+<p>nosso cantinho 💕</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=210226">
+</div>
+
+<div class="footer">
+feito com amor 🦜💕🐦‍⬛
+</div>
+
+</div>
+
+</div>
+
+<script>
+function entrar(){
+const senha=document.getElementById('senha').value;
+
+if(senha==='210226'){
+document.getElementById('login').style.display='none';
+document.getElementById('site').classList.remove('hidden');
+}else{
+alert('senha incorreta 💔');
+}
+}
+
+function abrirCarta(){
+document.getElementById('carta').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
+```
